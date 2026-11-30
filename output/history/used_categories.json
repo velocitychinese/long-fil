@@ -611,7 +611,39 @@
     {
       "category": "Courage",
       "date": "2026-11-29"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Patience",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Motivation",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-11-30"
     }
   ],
-  "last_updated": "2026-11-29T12:36:41.513404"
+  "last_updated": "2026-11-30T14:28:53.745890"
 }
