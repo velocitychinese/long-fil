@@ -25447,7 +25447,399 @@
       "transliteration": "pi-naTA-wad KI-ta, pe-ro may hanGAN-an aKo",
       "category": "Forgiveness",
       "generated_at": "2026-12-03T03:08:35.025687"
+    },
+    {
+      "english": "Is this medicine for pain relief?",
+      "filipino": "Ang gamot na ito ba ay pangpawala ng sakit?",
+      "transliteration": "Ang GA-mot na I-to ba ay PANg-pa-wa-la ng SO-kat?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Do you carry antibiotics here?",
+      "filipino": "May antibiotics ba kayo dito sa botika?",
+      "transliteration": "May an-ti-bi-OT-iks ba KA-yo di-to sa BO-ti-ka?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "How much is a doctor consultation?",
+      "filipino": "Magkano ang konsulta sa doktor?",
+      "transliteration": "MAG-ka-no ang kon-SUL-ta sa DOK-tor?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Can I get a flu test?",
+      "filipino": "Pwede po ba magpatest ng flu?",
+      "transliteration": "PWEE-de po ba mag-pa-TEST ng FLU?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "My throat hurts, should I see you?",
+      "filipino": "Masakit po ang lalamunan ko, magpapatingin po ba ako?",
+      "transliteration": "Ma-sa-kit po ang la-la-MU-nan ko, mag-pa-pa-TIN-gin po ba A-ko?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Is this medication causing drowsiness?",
+      "filipino": "Nakakaantok ba ang gamot na ito?",
+      "transliteration": "Na-ka-kaAN-tok ba ang gaMOT na I-to?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "I need help with stomach pain.",
+      "filipino": "Kailangan ko ng gamot para sa sakit ng tiyan.",
+      "transliteration": "KAI-la-ngan ko ng GA-mot pa-ra sa SA-kit ng TI-yan.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Let’s pick a day that works.",
+      "filipino": "Pumili tayo ng araw na bagay sa atin.",
+      "transliteration": "PUMILI tayo ng ARAW na BAGAY sa ATIN.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "What’s our goal for this meeting?",
+      "filipino": "Ano ang goal natin sa meeting na ito?",
+      "transliteration": "ANO ang GOAL natin sa MEETING na ITO?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Can we decide the order first?",
+      "filipino": "Pwede ba nating unahin ang pagkakasunod-sunod?",
+      "transliteration": "PWede ba nating UNAHIN ang PAGKAKASUNOD-sunod?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Let’s avoid last-minute changes, please.",
+      "filipino": "Subukan nating iwasan ang biglang pagbabago, please.",
+      "transliteration": "Subukan nating iwasan ang BIGLANG PAGBABAGO, PLEASE.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "I want a clear next action.",
+      "filipino": "Gusto ko ng malinaw na next step.",
+      "transliteration": "GUSTO ko ng MALINAW na NEXT STEP.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Who’s doing what, so it’s fair?",
+      "filipino": "Sino ang gagawa ng ano, para patas?",
+      "transliteration": "SINO ang GAGAWA ng ANO, PARA PATAS?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Let’s set a realistic time window.",
+      "filipino": "Mag-set tayo ng makatotohanang time window.",
+      "transliteration": "MAG-set tayo ng makakOTOHANANG TIME WINDOW.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "What brands do you carry?",
+      "filipino": "Anong mga brand ang meron kayo?",
+      "transliteration": "Ano-ng mga BRAND ang meron KAYO?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "How do I check the receipt?",
+      "filipino": "Paano ko po i-check ang resibo?",
+      "transliteration": "Paano ko PO i-CHECK ang re-SI-bo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Is there a student discount?",
+      "filipino": "May student discount ba?",
+      "transliteration": "May STUDENT dis-kount BA?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Do you have price lists available?",
+      "filipino": "May mga price list ba kayo?",
+      "transliteration": "May mga PRICE list ba KAYO?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "What payment methods are accepted here?",
+      "filipino": "Anong paraan ng bayad ang tinatanggap niyo?",
+      "transliteration": "A-nong pa-RAAN ng BAYAD ang TI-na-tang- GAP ni-yo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Can I reserve this for later?",
+      "filipino": "Pwede ko bang i-reserve ito muna?",
+      "transliteration": "PWE-de ko bang i-re-ZERVE i-to MU-na?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Is the label the final price?",
+      "filipino": "Final price na ba ang naka-label?",
+      "transliteration": "FI-nal PRIS na ba ang NA-ka- la-BEL?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Can I get an early check-in?",
+      "filipino": "Pwede ba akong mag early check-in?",
+      "transliteration": "PWEDE ba akong mag EAR-ly check-IN?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "How do I use the room safe?",
+      "filipino": "Paano ko gagamitin ang room safe?",
+      "transliteration": "PAA-no ko ga-GA-mitin ang room SAFE?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Is there a gym or fitness room?",
+      "filipino": "May gym ba o fitness room dito?",
+      "transliteration": "MAY gym ba o FIt-ness ROOM di-to?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Do you have an iron and ironing board?",
+      "filipino": "May bakal at pamamalantsa ba kayo?",
+      "transliteration": "May BAKAL at pa-MA-malantsa ba KAY-o?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Can I have extra blankets, please?",
+      "filipino": "Maaari ba akong humingi ng dagdag na kumot?",
+      "transliteration": "MAA-aari ba aKONG hu-MIN-gi ng DAG-dag na KU-mot?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "What’s the Wi-Fi password, please?",
+      "filipino": "Ano po ang Wi-Fi password?",
+      "transliteration": "A-no PO ang Wi-Fi PASS-word?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Does my room have air conditioning?",
+      "filipino": "May air conditioning ba ang silid ko?",
+      "transliteration": "May AIR con-DI-shun-ing ba ang si-LID ko?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Win the moment, then keep going.",
+      "filipino": "Manalo sa sandaling ito, tuloy lang.",
+      "transliteration": "Ma-NALO sa san-DAL-ing i-TO, tu-LAY lang.",
+      "category": "Success",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Choose courage over comfort, right now.",
+      "filipino": "Piliin ang tapang kaysa sa ginhawa ngayon.",
+      "transliteration": "Pi-li-in ang TA-pang ke-sa sa GIN-ha-wa NGAY-on.",
+      "category": "Success",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Send the email, even if rushed.",
+      "filipino": "Ipadala ang email, kahit medyo nagmamadali.",
+      "transliteration": "I-pa-da-la ang E-mal, kahit me-DO-ing na-gma-ma-da-li.",
+      "category": "Success",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "You can start with one small action.",
+      "filipino": "Kaya mong magsimula sa isang maliit na hakbang.",
+      "transliteration": "KA-ya mong mag-SIMu-la sa i-sang ma-li-it na hak-BANG.",
+      "category": "Success",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Say thank you, then do it again.",
+      "filipino": "Magpasalamat, pagkatapos gawin ulit.",
+      "transliteration": "Mag-pa-SA-la-mat, pag-ka-tapos ga-win U-lit.",
+      "category": "Success",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Make it simple, then make it done.",
+      "filipino": "Gawing simple, pagkatapos tapusin.",
+      "transliteration": "Gaw-inng SIM-ple, pag-ka-tapos ta-Pu-sin.",
+      "category": "Success",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Keep promises to yourself today.",
+      "filipino": "Tuparin mo ang mga pangako sa sarili mo ngayon.",
+      "transliteration": "Tu-pa-RIN mo ang mga pan-GA-ko sa sa-RI-li mo NGAY-on.",
+      "category": "Success",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Hope is a daily decision, not a mood",
+      "filipino": "Ang pag-asa ay araw-araw na pasya, hindi lang mood.",
+      "transliteration": "Ang pag-ASA ay araw-ARAW na PASYA, hindi lang mood.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Make room for joy, right now",
+      "filipino": "Maglaan ka ng puwang sa saya ngayon din.",
+      "transliteration": "Mag-lAAN ka ng PUWANG sa saYA NGAYON din.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Do one thing, then celebrate it",
+      "filipino": "Gawin mo muna ang isang bagay, tapos ipagdiwang mo.",
+      "transliteration": "Gawin mo MUNA ang I-SANG baGAY, ta-pos ipagDIWANG mo.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "You’re stronger than your loudest worry",
+      "filipino": "Mas malakas ka kaysa sa pinakamalakas na alalahanin mo.",
+      "transliteration": "Mas maLAKAS ka kaysa sa pinakamaLAKAS na aLAhanin mo.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Call it progress, even if it’s slow",
+      "filipino": "Tawagin mo itong pag-unlad, kahit mabagal.",
+      "transliteration": "Tawagin mo itong pag-UNLAD, kahit maBAgal.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Let your heart lead, not panic",
+      "filipino": "Hayaan mong manguna ang puso, hindi ang panic.",
+      "transliteration": "Ha-YaAn mong maNGUNA ang PU-so, hin-di ang paNIC.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Write a thank-you, even briefly",
+      "filipino": "Isulat mo ang pasasalamat, kahit maikli lang.",
+      "transliteration": "IsuLAT mo ang pa-sa-saLA-mat, kahit maIKli lang.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "I slow down, I stay kind.",
+      "filipino": "Dahan-dahan ako, mananatili akong mabait.",
+      "transliteration": "DAHAN-DAHAN ako, mananatili akong MAbaIT.",
+      "category": "Balance",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "I take breaks before I burn out.",
+      "filipino": "Nagpapahinga ako bago ako maubos.",
+      "transliteration": "Nagpapahinga ako BAGO ako MAUBOS.",
+      "category": "Balance",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "I keep my focus on one thing.",
+      "filipino": "Iniingatan ko ang atensyon ko sa isang bagay lang.",
+      "transliteration": "Iniingatan ko ang aTENsyon ko sa ISANG bagay lang.",
+      "category": "Balance",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "I say no softly, then move on.",
+      "filipino": "Mahinahon akong tumanggi, tapos sumusunod ako sa sarili kong pace.",
+      "transliteration": "MAHINAHON akong TUMANGGI, tapos SUSUNOD ako sa SARILI kong pace.",
+      "category": "Balance",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "My body leads, I listen.",
+      "filipino": "Nauuna ang katawan ko, nakikinig ako.",
+      "transliteration": "NAuuna ang KATAwan ko, nakikinig ako.",
+      "category": "Balance",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Before reacting, I check my needs.",
+      "filipino": "Bago ako sumagot, chine-check ko muna kung ano ang kailangan ko.",
+      "transliteration": "BAGO ako SUMagot, chine-CHeCK ko muna kung ANO ang kailangan ko.",
+      "category": "Balance",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "I choose rest, even with work waiting.",
+      "filipino": "Pahinga ang pipiliin ko, kahit may naghihintay na trabaho.",
+      "transliteration": "PahINGa ang pIPILin ko, kahit may Naghihintay na TRAbo.",
+      "category": "Balance",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Hi, this is about your order.",
+      "filipino": "Hi, tungkol po ito sa inyong order.",
+      "transliteration": "Hi, tUNGkol PO ito SA inyoNG orDER.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Can you send that by SMS?",
+      "filipino": "Pwede ninyong i-text iyon?",
+      "transliteration": "Pwede niNYong i-TEXT iYON?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "I need to reach you urgently.",
+      "filipino": "Kailangan kitang maabutan, urgent po ito.",
+      "transliteration": "KailaNgan KItaNG maAABotAN, URgent po iTO.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Please confirm you received my message.",
+      "filipino": "Pakikumpirma po na natanggap ninyo ang mensahe ko.",
+      "transliteration": "PaKIKumpirma po na naTIanggap niNYo ang menSAHE ko.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Is it okay if I call later?",
+      "filipino": "Okay lang po ba kung tatawag ako mamaya?",
+      "transliteration": "OkaY lang po ba kung tataWAG aKO maMAYA?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "I’ll be there in five minutes.",
+      "filipino": "Narito ako sa loob ng limang minuto.",
+      "transliteration": "naRIto aKO sa LOob ng LImaNG MI-nu-to.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-04T04:50:38.997338"
+    },
+    {
+      "english": "Where can I park near you?",
+      "filipino": "Saan po ako puwedeng mag-park malapit sa inyo?",
+      "transliteration": "SAan po aKO pUwe-deNG mag-PARK maLAPit sa inyo?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-04T04:50:38.997338"
     }
   ],
-  "last_updated": "2026-12-03T03:08:35.025687"
+  "last_updated": "2026-12-04T04:50:38.997338"
 }
