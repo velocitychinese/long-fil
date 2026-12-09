@@ -867,7 +867,39 @@
     {
       "category": "Kindness",
       "date": "2026-12-08"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-09"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-09"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-09"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2026-12-09"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-09"
+    },
+    {
+      "category": "Creativity",
+      "date": "2026-12-09"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-09"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-09"
     }
   ],
-  "last_updated": "2026-12-08T14:56:30.248290"
+  "last_updated": "2026-12-09T17:24:02.378028"
 }

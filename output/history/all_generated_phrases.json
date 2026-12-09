@@ -27407,7 +27407,399 @@
       "transliteration": "Hihintayin KITA, kahit maBAGAL.",
       "category": "Kindness",
       "generated_at": "2026-12-08T14:56:30.229331"
+    },
+    {
+      "english": "Where can I buy a SIM card?",
+      "filipino": "Saan ako makakabili ng SIM card?",
+      "transliteration": "Saan ako MAKA-kabI LI ng SIM card?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Is there a currency exchange nearby?",
+      "filipino": "May malapit bang palitan ng pera?",
+      "transliteration": "May maLAPIT bang paLI-tan ng Pera?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Do I need to print my ticket?",
+      "filipino": "Kailangan ko bang mag-print ng tiket?",
+      "transliteration": "KailaNGan ko bang mag-print ng TI-ket?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "How do I use the self check-in?",
+      "filipino": "Paano ko gagamitin ang self check-in?",
+      "transliteration": "PAa-no ko gaGAmitin ang self check-in?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "My boarding pass won’t scan, sorry.",
+      "filipino": "Hindi nag-scan ang boarding pass ko, pasensya na.",
+      "transliteration": "HIN-di nag-scan ang BOARD-ing pass ko, pa-SEN-sya na.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Can you direct me to the lounge?",
+      "filipino": "Maaari mo ba akong ituro sa lounge?",
+      "transliteration": "MAA-aari mo ba akong I-tuRo sa lounge?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Is the Wi-Fi working in here?",
+      "filipino": "Gumagana ba ang Wi-Fi dito?",
+      "transliteration": "Gu-maGAna ba ang Wi-Fi DI-to?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "I agree, and here s why.",
+      "filipino": "Sang-ayon ako, at heto ang dahilan.",
+      "transliteration": "Sang-AYON ako, at heto ang DAHILAN.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Yes, that fits what I believe.",
+      "filipino": "Oo, bagay iyon sa paniniwala ko.",
+      "transliteration": "Oo, BAGAY iyon sa PANI-NI-WA-LA ko.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "That s true, but I disagree.",
+      "filipino": "Totoo iyon, pero hindi ako sumasang-ayon.",
+      "transliteration": "TOO-too iyan, pero HINDI ako sumasang-AYON.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "I can go along with that.",
+      "filipino": "Kaya kong sumang-ayon doon.",
+      "transliteration": "KA-ya kong su-mang-AYON doon.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "I m not buying that idea.",
+      "filipino": "Hindi ko iyon pinapaniwalaan.",
+      "transliteration": "HINDI ko iyan pinapaniwalaan.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "I respect it, but I m out.",
+      "filipino": "Iginagalang ko, pero hindi ako sasama.",
+      "transliteration": "I-gi-naGA-LANG ko, pero HINDI ako SA-sa-ma.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Let s do it your way.",
+      "filipino": "Gawin natin sa paraan mo.",
+      "transliteration": "GA-win natin sa PA-ram mo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "How do I get to the market?",
+      "filipino": "Paano po ako makakapunta sa palengke?",
+      "transliteration": "PAANo po aKong makakapunta SA paLENke?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Is there a walkway to the mall?",
+      "filipino": "May daanan ba papuntang mall?",
+      "transliteration": "May DAANan ba papuntang mall?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Where can I park nearby, please?",
+      "filipino": "Saan po ako puwedeng mag-park dito malapit?",
+      "transliteration": "SAan po aKong PUWedeNG mag-PARK diTO maLAPIT?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Which bus is best for this area?",
+      "filipino": "Aling bus po ang pinakamaganda para dito?",
+      "transliteration": "AANing BUS po ang piNAKAmaganda paRA diTO?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "What side of the street should I be on?",
+      "filipino": "Saang bahagi po ng kalsada ako dapat naroon?",
+      "transliteration": "SAang baHAGI po ng kalSAda aKO DApat naROOn?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Can I walk there safely at night?",
+      "filipino": "Pwede bang maglakad doon nang ligtas sa gabi?",
+      "transliteration": "PWEde bang magLAKAD doon nang LIGtas sa GABI?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Are there stairs, or is it ramped?",
+      "filipino": "May hagdan ba, o may daanan para sa wheelchair?",
+      "transliteration": "May HAgan ba, o may daANan paRA sa WHEELchair?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "I forgive you, but I slow down.",
+      "filipino": "Pinapatawad kita, pero dahan-dahan muna tayo.",
+      "transliteration": "paNAnATAwad KITA, pero dahaN-DAHAN muNA tayo",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "I won’t punish you with resentment.",
+      "filipino": "Hindi na kita sisingilin ng sama ng loob.",
+      "transliteration": "hinDI na KIta siSInGIlIn ng saMA ng loob",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "I’m ready to let love lead.",
+      "filipino": "Handa na akong ipauna ang pagmamahal.",
+      "transliteration": "hanDA na aKONG iPaUNA ang pagmaMAhal",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "We can talk again, calmly.",
+      "filipino": "Pwede tayong mag-usap ulit, nang mahinahon.",
+      "transliteration": "PWEde taYOng mag-uSAp uLIT, nang mahinAhoN",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Your apology reaches me, finally.",
+      "filipino": "Napapakinggan ko ang paghingi mo ng tawad, sa wakas.",
+      "transliteration": "naPAGkiKiNgan ko ang pagHINGI mo ng taWAD, sa waKAS",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "I forgive you, even with tears.",
+      "filipino": "Pinapatawad kita, kahit may luha.",
+      "transliteration": "piNAnATAwad KITA, kahit may LUha",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "I choose repair over return to hurt.",
+      "filipino": "Pinipili kong ayusin, hindi bumalik sa sakit.",
+      "transliteration": "piNipiLI kong aYUsin, hinDI bumalik sa saKIT",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "What bread goes best with soup?",
+      "filipino": "Anong tinapay ang bagay sa sopas?",
+      "transliteration": "Anong tiNAPAY ang BAga sa SOpas?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Is the cheesecake creamy, not dry?",
+      "filipino": "Creamy ba ang cheesecake, hindi tuyot?",
+      "transliteration": "CREam-y ba ang CHEESE-cake, hin-DI TU-yot?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Can I get it extra hot?",
+      "filipino": "Pwede po ba, sobrang init?",
+      "transliteration": "PUWEde po ba, soBRANG INIT?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Do you have cinnamon rolls today, too?",
+      "filipino": "May cinnamon rolls din ba ngayon?",
+      "transliteration": "May CINna-mon rolls DIN ba NGAYon?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Which pastries are best seller today?",
+      "filipino": "Ano ang best seller ninyong pastry ngayon?",
+      "transliteration": "ANO ang BEST SEL-ler NI-nyong PAStry NGAYon?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Do you have caramel drizzle options?",
+      "filipino": "May caramel drizzle ba kayo?",
+      "transliteration": "May caRA-meI drizzle ba KAYo?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "I’ll take a plain croissant, please.",
+      "filipino": "Kukunin ko po yung plain croissant.",
+      "transliteration": "KU-ku-nin ko po yung plain KRWA-sont.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Break it, then build it smarter.",
+      "filipino": "Basagin muna, tapos buuin nang mas matalino.",
+      "transliteration": "Basagin MUna, tapos BuiIN nang mas maTAliNo.",
+      "category": "Creativity",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Try making a prototype, not a speech.",
+      "filipino": "Subukan mong gumawa ng prototype, hindi puro paliwanag.",
+      "transliteration": "SuBUkaN mong GUmaWA ng PROtoTYpe, INdi puro paLIAWaGn.",
+      "category": "Creativity",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Ask, what would a kid do?",
+      "filipino": "Tanungin mo, ano ang gagawin ng bata?",
+      "transliteration": "TaNUngin mo, aNO ang GAgaWin ng baTA.",
+      "category": "Creativity",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Give yourself five minutes to brainstorm.",
+      "filipino": "Bigyan mo ang sarili mo ng limang minuto para mag-brainstorm.",
+      "transliteration": "BiGyan mo ang SARili mo ng LImang MInuTo para mag-BRAINstorm.",
+      "category": "Creativity",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Use silence, let ideas surface.",
+      "filipino": "Gumamit ng katahimikan, hayaan mong lumitaw ang ideya.",
+      "transliteration": "GUmaMIT ng kaTAHiMikAn, hayaan mong luMItaW ang iDEya.",
+      "category": "Creativity",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Steal the vibe, not the exact lines.",
+      "filipino": "Hanguin ang tamang dating, hindi ang eksaktong linya.",
+      "transliteration": "HaNguin ang taMANG DAting, hinDI ang ekSakTONG LInya.",
+      "category": "Creativity",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Turn feedback into your next draft.",
+      "filipino": "Gawing gasolina ang feedback, para sa susunod mong draft.",
+      "transliteration": "Gawing gaSOliNA ang FEEDbak, paRa sa suSUnod mong draFt.",
+      "category": "Creativity",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Gardening quiets my thoughts, right away",
+      "filipino": "Ang paghahardin ay nagpapatahimik sa isip ko agad.",
+      "transliteration": "Ang PAGHAHARDIN ay nagpapatahimik sa ISIP ko AGAD.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "I journal tiny moments, not perfection",
+      "filipino": "Nagjo-journal ako ng maliliit na sandali, hindi ng kahusayan.",
+      "transliteration": "NagJO-journal ako ng maLIiit na SAN dali, HINDI ng kaHUSayan.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "I stretch, then my shoulders unclench",
+      "filipino": "Ini-stretch ko ang katawan, tapos bumibitaw ang balikat ko.",
+      "transliteration": "Ini-STRETCH ko ang katawan, TAPOS bumibitaw ang BALI kat ko.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "I play with rhythm, tapping my fingers",
+      "filipino": "Kumakatok ako sa ritmo, tap-tap lang ng daliri.",
+      "transliteration": "KuMA ka tok ako sa RITmo, tap-TAP lang ng daLIRi.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "I make tea, then listen to silence",
+      "filipino": "Gumagawa ako ng tsaa, tapos nakikinig ako sa katahimikan.",
+      "transliteration": "GuMA ka gawa ako ng TSA a, tapos naKI kinig ako sa kaTAHI mikAN.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Museum days recharge me, surprisingly fast",
+      "filipino": "Kapag nasa museo ako, bigla akong na-a-energize, ang bilis pa.",
+      "transliteration": "KaPag na sa MUseum ako, BIgla akong na-a-EnerGIZE, ang BI lis pa.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "I dance alone in the kitchen",
+      "filipino": "Sumasayaw ako mag-isa sa kusina.",
+      "transliteration": "SuMASA yaw ako maG-isa sa kuSInA.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Same, I totally get that vibe.",
+      "filipino": "Ako rin, gets ko yung vibe.",
+      "transliteration": "Ako RIN, GETS ko yung vibe.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Hala, grabe ka naman sa bilis.",
+      "filipino": "Hala, grabe ka naman sa bilis.",
+      "transliteration": "HALA, GRABE ka naman sa bilis.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Ay, wag mo akong ganyanin, ha?",
+      "filipino": "Ay, wag mo akong ganyanin, ha?",
+      "transliteration": "Ay, WAG mo akong ganyanin, HA?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Wait, where did you get that?",
+      "filipino": "Sandali, saan mo nakuha yan?",
+      "transliteration": "SANDALI, SAAN mo NAKUHA yan?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "Let me see, show me that!",
+      "filipino": "Tingnan natin, pakita mo nga.",
+      "transliteration": "Tingnan natin, PAKITA mo nga.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "No choice, kailangan natin ‘to.",
+      "filipino": "Wala tayong choice, kailangan natin ‘to.",
+      "transliteration": "WALA tayong CHOICE, KAILANGAN natin eto.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-09T17:24:02.358432"
+    },
+    {
+      "english": "That looks so good, ang galing!",
+      "filipino": "Ang sarap nito, ang galing!",
+      "transliteration": "Ang SARAP nito, ang GALING!",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-09T17:24:02.358432"
     }
   ],
-  "last_updated": "2026-12-08T14:56:30.229331"
+  "last_updated": "2026-12-09T17:24:02.358432"
 }
