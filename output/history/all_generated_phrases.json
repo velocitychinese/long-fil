@@ -29759,7 +29759,399 @@
       "transliteration": "kuMUsTa lang, paRA SIgURO aKO",
       "category": "Kindness",
       "generated_at": "2026-12-14T20:02:27.258566"
+    },
+    {
+      "english": "I talk to myself gently, today.",
+      "filipino": "Kausap ko ang sarili ko nang mahinahon, ngayon.",
+      "transliteration": "Ka-u-sap ko ang sa-ril-i ko nang ma-hi-na-hon, NGAYON.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I choose calm for my body.",
+      "filipino": "Pipiliin ko ang kalmado para sa katawan ko.",
+      "transliteration": "Pi-pi-li-in ko ang kal-ma-do pa-ra sa KA-ta-ban ko.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "My heart can slow down too.",
+      "filipino": "Puwede ring huminto nang konti ang puso ko.",
+      "transliteration": "PU-we-de ring hu-mi-to nang KON-ti ang pu-so ko.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I let worry sit beside me.",
+      "filipino": "Hahayaan kong umupo ang pag-aalala sa tabi ko.",
+      "transliteration": "Ha-ha-ya-an kong u-po ang pa-ga-a-la-la sa TA-bi ko.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I soften, not shrink.",
+      "filipino": "Lumalambot ako, hindi ako lumiit.",
+      "transliteration": "Lu-ma-lam-bot a-ko, hin-di a-ko lu-mi-it.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I’m safe in this moment.",
+      "filipino": "Ligtas ako sa sandaling ito.",
+      "transliteration": "LIG-tas a-ko sa SAN-dal-ing i-to.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I name the feeling, then release.",
+      "filipino": "Ngayon ko lang tatawagin ang nararamdaman, tapos pakawalan.",
+      "transliteration": "NGAY-on ko lang ta-ta-wA-gin ang na-ra-ram-da-man, TAPOS pa-ka-wa-lan.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Say it again, I need to hear.",
+      "filipino": "SABIHIN mo ulit, kailangan ko marinig.",
+      "transliteration": "sABIHin mo ulit, kAILangan ko maRINig",
+      "category": "Love",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I want your yes, not your silence.",
+      "filipino": "Gusto ko ang oo mo, hindi yung katahimikan.",
+      "transliteration": "gUSto ko ang oo mo, HINDI yung kataHIMikan",
+      "category": "Love",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Let me hug you before we talk.",
+      "filipino": "HAYAAN mo akong yakapin ka bago tayo mag-usap.",
+      "transliteration": "hAYaan mo aKONG yakAPin ka BAgo tayo mag-usap",
+      "category": "Love",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "We can laugh, then fix it.",
+      "filipino": "Pwede tayong tumawa muna, tapos ayusin.",
+      "transliteration": "pWEde tayong tUmaa muna, taPOS ayuSIN",
+      "category": "Love",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Thank you for choosing my side.",
+      "filipino": "Salamat kasi pinipili mo rin ang panig ko.",
+      "transliteration": "saLAMat kasi piNIPili mo rin ang paNIG ko",
+      "category": "Love",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "When you comfort me, I soften fast.",
+      "filipino": "Kapag hinahaplos mo ang loob ko, lumalambot agad ako.",
+      "transliteration": "kaPag hiniHAPlos mo ang loob ko, lumalAMBOT aGAD ako",
+      "category": "Love",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I feel safe when you listen fully.",
+      "filipino": "Ligtas ako kapag lubos mong pinapakinggan.",
+      "transliteration": "lIGtas aKO kaPAG luBos mong pinaPAKinggan",
+      "category": "Love",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Wait, what did you just say?",
+      "filipino": "Sandali, ano ba sinabi mo?",
+      "transliteration": "SANda li, aNO ba siNIP mo?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Girl, that is so extra.",
+      "filipino": "Ate, ang arte mo naman.",
+      "transliteration": "Ate, ang AR-te mo naMAN.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Stop, you’re scaring me.",
+      "filipino": "Hoy, nakakatakot ka.",
+      "transliteration": "HOY, naKAKaTAkot ka.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "That sounds fishy to me.",
+      "filipino": "Medyo suspicious, ah.",
+      "transliteration": "meDYO susPIshus, ah.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I’m gonna sleep now, goodnight.",
+      "filipino": "Matutulog na ako, good night na.",
+      "transliteration": "maTUtuLOG na aKO, good NIGHT na.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Let’s go, don’t overthink it.",
+      "filipino": "Tara na, wag nang isip nang isip.",
+      "transliteration": "TAra na, wag nang iSIP nang iSIP.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Hurry up, I’m getting hungry.",
+      "filipino": "Bilisan mo, gutom na ako.",
+      "transliteration": "biLI-san mo, guTOM na aKO.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I write captions, then laugh.",
+      "filipino": "Sumusulat ako ng mga caption, tapos natawa ako.",
+      "transliteration": "Susulat AKO ng mga CAPtion, tapos NATAwa ako.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I fold laundry slowly, mindfully.",
+      "filipino": "Dahan-dahan kong tiklop ang labada, nang may pag-iisip.",
+      "transliteration": "DAhan-dahan KONG tiKlop ang LAbaDA, nang may pag-IISip.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I brew coffee and journal quietly.",
+      "filipino": "Nagkakape muna ako, tapos nagjo-journal nang tahimik.",
+      "transliteration": "NagkaKAPE muNA aKO, tapos nagJO-journal nang taHIMik.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I mend a small tear today.",
+      "filipino": "Aayusin ko muna ang munting butas o sira sa damit.",
+      "transliteration": "AaAYuSIN ko muNA ang MUNting buTAS o sIra sa daMIT.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I try a new sauce, no stress.",
+      "filipino": "Sinusubukan ko lang ang bagong sauce, nang walang pressure.",
+      "transliteration": "SiNUsuBOkAn ko lang ang BAgoNG sauce, nang walang PRESsure.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I wash dishes to reset my brain.",
+      "filipino": "Hugas pinggan, parang nagri-reset ng isip ko.",
+      "transliteration": "HUGas PINGgan, paRANG nagRI-reSET ng iSIP ko.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I play a puzzle, piece by piece.",
+      "filipino": "Nagpupuzzle ako, piraso-por-piraso lang.",
+      "transliteration": "NagPUpuZzel aKO, piRAYso-por-piRAYso lang.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I’m lost, can you help please?",
+      "filipino": "Nawawala po ako, pwede ba kayong tumulong?",
+      "transliteration": "NawawALA po ako, pweDe ba kayong tumuLUNG?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Which direction is downtown from here?",
+      "filipino": "Saan po ang downtown na direksyon mula rito?",
+      "transliteration": "Saan po ang downTOWN na diReKsyon mula RITo?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Is there a way around this block?",
+      "filipino": "May daan po ba sa paligid ng kalyeng ito?",
+      "transliteration": "May daan po ba sa paKILiRAN ng KAlyeng iTO?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "What’s the quickest route from here?",
+      "filipino": "Ano po ang pinakamabilis na daan mula rito?",
+      "transliteration": "Ano po ang pinakaMABILis na DAAN mula RITo?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Do I pass the school on my left?",
+      "filipino": "Dadaan po ba ako sa eskwela sa kaliwa?",
+      "transliteration": "DAadaan po ba aKo sa esKWElA sa kaLIwa?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Where can I find a taxi here?",
+      "filipino": "Saan po may mapagkukuhaan ng taxi dito?",
+      "transliteration": "Saan po may maPagkuKUHAn ng takSI diTO?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Can I walk there, roughly how long?",
+      "filipino": "Pwede po bang lakarin, mga ilang minuto ba iyon?",
+      "transliteration": "Pwede po bang laKaRin, mga iLANG miNUToyon?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Start with a blank page, breathe.",
+      "filipino": "Magsimula sa blangko na pahina, huminga.",
+      "transliteration": "MAG-simula sa blANG-ko na PAH-i-na, huMI-na.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Make it ugly first, then improve fast.",
+      "filipino": "Gawin muna itong pangit, tapos pahusayin agad.",
+      "transliteration": "GA-win MU-na I-tonG paNGit, ta-pos pahU-sa-yin A-GAD.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Turn a real problem into a story.",
+      "filipino": "Itransform ang tunay na problema, gawing kuwento.",
+      "transliteration": "iTROnSFORm ang TU-nay na PROB-lema, ga-win king Kuu-wen-to.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Collect one surprising detail today.",
+      "filipino": "Kumuha ng isang nakakagulat na detalye ngayon.",
+      "transliteration": "KU-mu-ha ng i-SA-ng na-ka-kaGu-lat na de-TA-lye NGayon.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Change the medium, same message.",
+      "filipino": "Baguhin ang midyum, pareho ang mensahe.",
+      "transliteration": "baGU-in ang MI-dyum, pa-re-ho ang MEN-sa-he.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Look at it upside down once.",
+      "filipino": "Baligtarin muna, tingnan nang sandali.",
+      "transliteration": "ba-LIG-tar-in MU-na, ting-NAN nang SAN-da-li.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Name your goal in one plain sentence.",
+      "filipino": "Ilarawan ang layunin mo sa isang simpleng pangungusap.",
+      "transliteration": "i-la-RAn wa ang LA- yu-nin mo sa i-SA-ng simPLEng paNGuN-gUSAP.",
+      "category": "Creativity",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Thank you, I’m choosing forgiveness now.",
+      "filipino": "Salamat, pinipili ko ang pagpapatawad ngayon.",
+      "transliteration": "SALAMAT, pinipili ko ang PAGPAPATAWAD ngayon.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I hear you, and I forgive.",
+      "filipino": "Narinig kita, at nagpapatawad ako.",
+      "transliteration": "NARINIG KITA, at nagpapatawad ako.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I forgive you, but I stay alert.",
+      "filipino": "Papatawad ko yan, pero mananatili akong alerto.",
+      "transliteration": "PATAWAD ko yan, pero mananatili akong ALERTO.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Let’s heal, starting with honesty.",
+      "filipino": "Magpapagaling tayo, magsisimula sa katapatan.",
+      "transliteration": "Magpapagaling tayo, MAGSISIMULA sa KATAPATAN.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I forgive, even if it takes time.",
+      "filipino": "Pinapatawad kita, kahit matagal.",
+      "transliteration": "Pinapatawad kita, kahit MAtagal.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I’m ready to unclench my heart.",
+      "filipino": "Handa akong pakawalan ang paninikip ng puso.",
+      "transliteration": "Handa akong pakawalan ang paninikip ng PUSO.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I forgive you, and I can breathe again.",
+      "filipino": "Pinapatawad kita, at humihinga ulit ako.",
+      "transliteration": "Pinapatawad kita, at HUMIHINGA ulit ako.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Where is the airline counter?",
+      "filipino": "Saan po ang counter ng airline?",
+      "transliteration": "Saan PO ang counter ng AIRline?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Can I change seats, please?",
+      "filipino": "Pwede po bang magpalit ng seat?",
+      "transliteration": "PWEde PO bang magPALIT ng seat?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Is this the right terminal?",
+      "filipino": "Tama po ba ito na terminal?",
+      "transliteration": "TAMA po ba ITO na terminal?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "I need help with my e-ticket.",
+      "filipino": "Kailangan ko ng tulong sa e-ticket ko.",
+      "transliteration": "KAILANgan ko ng TULONG sa e-TIket ko.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Where can I buy snacks here?",
+      "filipino": "Saan po may mabibili na snacks dito?",
+      "transliteration": "SAAN po may mabibili na SNACKS DITO?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "Are there any baggage trolleys available?",
+      "filipino": "May available po bang baggage cart?",
+      "transliteration": "May available PO bang Baggage cart?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T23:50:58.792427"
+    },
+    {
+      "english": "How much is the taxi from here?",
+      "filipino": "Magkano po ang taxi papunta sa labas?",
+      "transliteration": "magKANO po ang TAXI papunTA sa LAbas?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T23:50:58.792427"
     }
   ],
-  "last_updated": "2026-12-14T20:02:27.258566"
+  "last_updated": "2026-12-15T23:50:58.792427"
 }
