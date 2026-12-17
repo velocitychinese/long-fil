@@ -1123,7 +1123,39 @@
     {
       "category": "Wisdom",
       "date": "2026-12-16"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Positive Life",
+      "date": "2026-12-17"
     }
   ],
-  "last_updated": "2026-12-16T14:53:53.919491"
+  "last_updated": "2026-12-17T10:33:41.528418"
 }
