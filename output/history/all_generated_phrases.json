@@ -31327,7 +31327,399 @@
       "transliteration": "SU-ma-sa-Sagot a-KO, ta-pos hu-mi-HI-ga a-KO.",
       "category": "Happiness",
       "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I grow by doing the boring part.",
+      "filipino": "Lumalago ako sa paggawa ng bagay na nakakainip.",
+      "transliteration": "LOO-mA-log ako sa pag-aarAL ng ba-gay na nakaa-kaNip.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I revisit lessons, not just new ones.",
+      "filipino": "Binabalikan ko ang aral, hindi lang mga bago.",
+      "transliteration": "biNA-baLIK ko ang a-ral, hin-di lang mga BA-go.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Small courage beats waiting for motivation.",
+      "filipino": "Mas matapang ang munting hakbang kaysa sa paghihintay ng motibasyon.",
+      "transliteration": "mas ma-TA-pang ang munting haK-bang kE-sa sa pag-hiHINTAY ng mo-ti-ba-syoN.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I practice even when nobody notices.",
+      "filipino": "Nag-eehersisyo ako kahit walang nakapapansin.",
+      "transliteration": "naG-ee-ER-sis-yo aKo kAhit wa-LANG na-ka-pa-pansin.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I choose one skill to build this week.",
+      "filipino": "Pipili ako ng isang kasanayan na bubuuin ngayong linggo.",
+      "transliteration": "pi-pi-LI aKo ng i-sang ka-saNAY-an na bu-buu- in NGAY-onG ling-go.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I notice my patterns, then adjust.",
+      "filipino": "Napapansin ko ang mga pattern ko, tapos umaaayos ako.",
+      "transliteration": "na-pa-paNsIN ko ang mga PA-tun ko, ta-pos uma-aA-yos aKo.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I talk myself through hard moments.",
+      "filipino": "Kinausap ko ang sarili ko sa mga mahihirap na sandali.",
+      "transliteration": "ki-na-u-sAP ko ang sa-RI-li ko sa mga ma-hi-hiRap na SAN-da-li.",
+      "category": "Growth",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I can do hard things today.",
+      "filipino": "Kaya ko ang mahihirap na bagay ngayon.",
+      "transliteration": "KAY-a ko ang ma-hi-hi-rap na BAGAY NGAY-on.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I steady myself, then I move.",
+      "filipino": "Pinapakalma ko muna ang sarili, saka ako kikilos.",
+      "transliteration": "pi-na-pa-KAL-ma ko MU-na ang sa-RI-li, sa-ka a-ko ki-KI-los.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "My courage shows up in small acts.",
+      "filipino": "Ipinapakita ang tapang sa maliliit na gawa.",
+      "transliteration": "i-pi-na-pa-KI-ta ang TA-pang sa ma-li-liit na GAWA.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I choose to breathe, not break.",
+      "filipino": "Humihinga muna ako, hindi ako bibitaw.",
+      "transliteration": "hu-mi-hiNGA mu-na a-ko, hin-di a-ko bi-BI-taw.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I set my pace, not my fear.",
+      "filipino": "Tinatakda ko ang bilis ko, hindi ang takot.",
+      "transliteration": "ti-na-ta-KDA ko ang BI-lis ko, hin-di ang TAKOT.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I keep my promises to myself.",
+      "filipino": "Tinutupad ko ang ipinangako ko sa sarili ko.",
+      "transliteration": "ti-nu-TU-pad ko ang i-pi-naN-GA-ko ko sa sa-RI-li ko.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I trust my strength to grow.",
+      "filipino": "Pinagkakatiwalaan ko ang lakas kong lumalago.",
+      "transliteration": "pi-naG-ka-ti-waa-la-an ko ang LA-kas kong lu-ma-LA-go.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Joy hits me in tiny surprises.",
+      "filipino": "Kumakapit sa akin ang kagalakan sa maliliit na sorpresa.",
+      "transliteration": "KumaKAPIT sa akIN ang KAgaLAKan sa maLIiT na SURpresa.",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I let myself enjoy the morning.",
+      "filipino": "Pinapayagan kong masiyahan ang umaga.",
+      "transliteration": "PiNaPaYAgan kong maSIYAhan ang uMAga.",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Today feels bright, even between tasks.",
+      "filipino": "Ang araw ko ay maliwanag, kahit sa gitna ng mga gawain.",
+      "transliteration": "Ang aRAW ko ay maLIwaNAG, KAHIT sa GItna ng mga gaWAIN.",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I smiled before I even spoke.",
+      "filipino": "Ngumiti ako bago pa ako magsalita.",
+      "transliteration": "NguMIti aKo BAgo pa aKo magSAliTa.",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "That random kindness made my day.",
+      "filipino": "Yung biglaang kabutihan, binago nito ang araw ko.",
+      "transliteration": "Yung BIglaang kaBUtiHan, biNAGO niTo ang aRAW ko.",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I’m choosing wonder over worry today.",
+      "filipino": "Pinipili ko ang pagtataka kaysa pag-aalala ngayon.",
+      "transliteration": "PiNipiLi ko ang pagtaTAka kaSA kaysa pag-aaALAla NGAyon.",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Laughter comes, and I follow it.",
+      "filipino": "Sumasama ang tawa, at sinusundan ko lang.",
+      "transliteration": "SuMAsaMA ang taWA, at suSINunDan ko lang.",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Hi, I’m glad we’re finally meeting.",
+      "filipino": "Hi, sobrang saya ko at nagkikita rin tayo.",
+      "transliteration": "Hi, SOBRANG saya ko at nag-KI-kita rin tayo.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "How’s your day treating you so far?",
+      "filipino": "Kumusta ang araw mo ngayon?",
+      "transliteration": "KU-musta ang ARAW mo NGA-yon?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Do you mind if we chat briefly?",
+      "filipino": "Okay lang ba kung makikipag-usap tayo sandali?",
+      "transliteration": "O-KEY lang ba kung ma-KI-paG-uSAP tayo SAN-dali?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I’m new to this group, how about you?",
+      "filipino": "Baguhan pa ako sa group na ito, ikaw naman?",
+      "transliteration": "BA-gu-han pa a-ko sa group na I-to, IKAW na-man?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "What are you excited about lately?",
+      "filipino": "Ano ang ikinatuwa mo nitong mga araw na ito?",
+      "transliteration": "A-no ang ikina-TU-wa mo nit-ong mga ARAW na I-to?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Your laugh is contagious, by the way.",
+      "filipino": "Nakakahawa ang tawa mo, sa totoo lang.",
+      "transliteration": "na-ka-HA-wa ang TA-wa mo, sa TA-too lang.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Where do you usually hang out nearby?",
+      "filipino": "Saan ka madalas tumambay dito malapit?",
+      "transliteration": "SAAN ka ma-da-las TU-mam-bay di-to ma-LA-pit?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Speak up for what is right.",
+      "filipino": "Magsalita ka para sa tama.",
+      "transliteration": "MagSAliTa ka paRA sa TAma.",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Turn stress into a useful plan.",
+      "filipino": "I-convert ang stress sa may kwentang plano.",
+      "transliteration": "I-konVERT ang stres sa may KWEntang plaNO.",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Aim your attention, not your mood.",
+      "filipino": "Itutok ang atensyon mo, hindi ang emosyon.",
+      "transliteration": "ItuTOK ang aTEnsyon mo, hinDI ang eMOsyon.",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Make today about meaningful repair.",
+      "filipino": "Gawin mong tungkol sa pag-aayos ang araw na ito.",
+      "transliteration": "GAwin mo ng TUtung sa pag-aAyoS ang aRAW na iTO.",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Protect your focus with simple boundaries.",
+      "filipino": "Ipatupad ang simpleng boundary para sa focus mo.",
+      "transliteration": "IpaTUPad ang SIMpleng bounDAry paRA sa FOCUS mo.",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Let your effort serve learning, not ego.",
+      "filipino": "Hayaang ang pagsisikap mo ay para sa pagkatuto, hindi ego.",
+      "transliteration": "HaYaang ang pagSIKap mo ay paRA sa paGkaTUTTo, hinDI eGO.",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Do the honest thing, then move.",
+      "filipino": "Gawin ang tapat na bagay, tapos umusad ka.",
+      "transliteration": "GAwin ang taPAT na baGAY, taPOS Uusad ka.",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I brought ice, do we need more?",
+      "filipino": "May dinala akong yelo, kailangan pa ba?",
+      "transliteration": "May diNALA aKONG yeLO, KEKElan pa ba?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "This crowd is so welcoming.",
+      "filipino": "Ang warm ng pagtanggap sa amin.",
+      "transliteration": "ang warm ng paGTAKAP sa aMIN.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Who’s picking the karaoke songs?",
+      "filipino": "Sino ang pipili ng mga kanta sa karaoke?",
+      "transliteration": "SIno ang piPIli ng mga KANta sa kaRAoke?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Can you save me a slice?",
+      "filipino": "Pwede mo bang itabi sa akin yung isang piraso?",
+      "transliteration": "PWEde mo bang itabi sa aKIN yung iSANG piRaso?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Let’s play something everyone can join.",
+      "filipino": "Maglaro tayo ng kahit anong game na swak sa lahat.",
+      "transliteration": "MAGlaRo taYO ng kahit aNONG game na swak sa LAhat.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I love the balloon colors, nice!",
+      "filipino": "Ang ganda ng kulay ng mga lobo.",
+      "transliteration": "ang GANda ng KUlay ng mga LObo.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Does the host want help today?",
+      "filipino": "Kailangan ba ng tulong ng host ngayon?",
+      "transliteration": "KEKElan ba ng TULONG ng host NGAYon?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I’m grateful for your gentle honesty.",
+      "filipino": "Pasalamat ako sa iyong banayad na katapatan.",
+      "transliteration": "PA-sa-la-mat AKO sa I-yoNG baNAY-ad na ka-ta-pa-tan",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Thank you for being my safe place.",
+      "filipino": "Salamat, ikaw ang naging ligtas kong lugar.",
+      "transliteration": "sa-la-MAT, I-kaW ang naging LI-gaS kong LU-lar",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Your help eased my worry, truly.",
+      "filipino": "Tinulungan mo akong mawala ang pag-aalala, talaga.",
+      "transliteration": "ti-nulun-gan mo aKONG ma-walA ang pa-ga-a-la-la, TA-la-ga",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I appreciate how you show up, again.",
+      "filipino": "Pinahahalagahan ko kung paano ka bumabalik at lumalapit.",
+      "transliteration": "pi-na-ha-ha-la-GAN ko kung PA-no ka BU-ma-balik at lu-ma-lapít",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Thanks for reminding me I’m not alone.",
+      "filipino": "Salamat sa pagpaalala na hindi ako nag-iisa.",
+      "transliteration": "sa-la-MAT sa pag-pa-pa-a-la-la na hin-di aKO nag-I-I-sa",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "I’m grateful for your steady leadership.",
+      "filipino": "Pasasalamat ako sa iyong matatag na pamumuno.",
+      "transliteration": "pa-sa-sa-la-mat aKO sa I-yoNG ma-ta-tag na pa-mu-Mu-no",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Thank you for noticing the details.",
+      "filipino": "Salamat sa pagkapansin sa mga detalye.",
+      "transliteration": "sa-la-MAT sa pag-ka-paNSIN sa mga de-TAY-li",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Does this bus accept my card?",
+      "filipino": "Tumatanggap ba ang bus na ito ng card ko?",
+      "transliteration": "TuMAatanggap ba ang bus na ito ng card KO?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Where can I buy an o-ticket?",
+      "filipino": "Saan ako makakabili ng ticket sa app?",
+      "transliteration": "Saan ako maKAkaBILI ng ticket sa AP?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Which stop is next for me?",
+      "filipino": "Aling stop ang kasunod para sa akin?",
+      "transliteration": "Aling stop ang kaSUNOD para sa aKIN?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "When is the last ride tonight?",
+      "filipino": "Kailan ang huling biyahe ngayong gabi?",
+      "transliteration": "KaiLAN ang huLING BIYAHE ngayong GAbi?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Is this the express route?",
+      "filipino": "Ito ba ang express na ruta?",
+      "transliteration": "Ito ba ang exPRESS na RUta?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Do I need to validate my ticket?",
+      "filipino": "Kailangan ko bang ipa-validate ang ticket?",
+      "transliteration": "Kailangan ko bang ipaa-VAliDATE ang TIcket?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Can I pay with coins only?",
+      "filipino": "Pwede ba puro barya lang ang bayad?",
+      "transliteration": "PWede ba PUro barya lang ang bAYad?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T22:51:35.981603"
     }
   ],
-  "last_updated": "2026-12-18T10:04:41.506779"
+  "last_updated": "2026-12-18T22:51:35.981603"
 }
