@@ -30935,7 +30935,399 @@
       "transliteration": "hi-na-ha-YAA-an kong maSI-la ang pag-un-LAD, pe-ro TOO-to.",
       "category": "Positive Life",
       "generated_at": "2026-12-17T10:33:41.500926"
+    },
+    {
+      "english": "I want to set up auto-debit.",
+      "filipino": "Gusto ko pong i-set up ang auto-debit.",
+      "transliteration": "GUS-TO ko pong i-set UP ang au-to-DEBIT",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "Can I withdraw using my card?",
+      "filipino": "Makaka-withdraw po ba ako gamit ang card?",
+      "transliteration": "MAKAKA-WITH-draw po ba a-ko gamit ang CARD",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "Is there a limit per day?",
+      "filipino": "May limit po ba kada araw?",
+      "transliteration": "MAY LIM-it po ba KA-DA aRAW",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "Where can I report lost cards?",
+      "filipino": "Saan po ako magrereport ng nawalang card?",
+      "transliteration": "SAAN po a-ko maGRERE-port ng na-wa-LANG CARD",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "Can I update my contact details?",
+      "filipino": "Pwede po ba i-update ang contact details ko?",
+      "transliteration": "PU- DE po ba i- up-DATE ang CON-tact de-TAYLS ko",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I need a checkbook for my account.",
+      "filipino": "Kailangan ko po ng checkbook para sa account ko.",
+      "transliteration": "KAI-laN-gaN ko po ng CHECK-buk para sa ac-COUNT ko",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "What documents for a remittance claim?",
+      "filipino": "Anong mga dokumento para sa claim ng remittance?",
+      "transliteration": "A-noNG mga DO-ku-MEN-to para sa CLAIM ng re-MIT-tance",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "Are you free for a quick call?",
+      "filipino": "Bukas ka ba sa mabilis na tawag?",
+      "transliteration": "BUkas ka ba sa mabilis na TAWAG?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "Call me, please. It’s important.",
+      "filipino": "Tawagan mo ako, pakiusap, mahalaga ito.",
+      "transliteration": "Tawagan mo ako, pakiusap, MAHALAGA ito.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I just texted you, did you see it?",
+      "filipino": "Nag-text na ako, nakita mo ba?",
+      "transliteration": "NAG-text na ako, NAKITA mo ba?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "Could you send a confirmation by text?",
+      "filipino": "Pwede mo bang ipaalam sa text na natanggap mo?",
+      "transliteration": "Pwede mo bang ipaALAM sa text na NATANGGAP mo?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "What’s the best time to reach you?",
+      "filipino": "Kailan ang pinakamagandang oras para tawagan ka?",
+      "transliteration": "KAILAN ang pinakamaGANDANG ORAS para TAWAGAN ka?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I need directions to your place.",
+      "filipino": "Kailangan ko ng directions papunta sa lugar mo.",
+      "transliteration": "KAILANGAN ko ng direksIOn papunta sa lugar mo.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "Please speak to the receptionist.",
+      "filipino": "Pakisabi sa receptionist, pakiusapan.",
+      "transliteration": "PakiSABI sa recepTIONist, pakiUSAPAN.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I’m holding on, step by step.",
+      "filipino": "Kapit lang ako, paunti-unti.",
+      "transliteration": "Kapit lang ako, paunti-unti.",
+      "category": "Hope",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I believe effort today will matter.",
+      "filipino": "Naniniwala akong may saysay ang pagsisikap ngayon.",
+      "transliteration": "Naniniwala akong may SAY-say ang pag-sisikap NGAY-on.",
+      "category": "Hope",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "Hope feels like a quiet yes.",
+      "filipino": "Ang pag-asa ay parang tahimik na oo.",
+      "transliteration": "Ang pag-ASA ay parang taHIMIK na oo.",
+      "category": "Hope",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I’ll survive this moment, then breathe.",
+      "filipino": "Aabutin ko ang oras na ito, tapos huminga ako.",
+      "transliteration": "Aa-BU-tin ko ang ORAS na ito, ta-pos HU-mi-ga ako.",
+      "category": "Hope",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "Even small wins keep hope alive.",
+      "filipino": "Kahit maliit na tagumpay, buhay ang pag-asa.",
+      "transliteration": "Kahit MALIIT na ta-GUM-pay, BU-hay ang pag-ASA.",
+      "category": "Hope",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I can rest without losing hope.",
+      "filipino": "Pahinga muna ako, at hindi nawawala ang pag-asa.",
+      "transliteration": "PAHIM-bi muna ako, at hin-DI nawa-wala ang pag-ASA.",
+      "category": "Hope",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I’m listening for hope in signs.",
+      "filipino": "Nakikinig ako sa pag-asa sa mga pahiwatig.",
+      "transliteration": "NaKI-ki-niG ako sa pag-ASA sa mga paHI-wat-ig.",
+      "category": "Hope",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "How spicy is your sinigang?",
+      "filipino": "Gaano ba kaanghang ang sinigang niyo?",
+      "transliteration": "GAAno ba kaANGHANG ang siNI-GANG niyo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "Do you have gluten-free choices?",
+      "filipino": "Mayroon ba kayong mga gluten-free na pagkain?",
+      "transliteration": "MAyroon ba KAyong mga GLUten-FREE na pag-ki-NA-in?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I want it less salty, please.",
+      "filipino": "Kaunti lang sa alat, please.",
+      "transliteration": "KAun-ti lang sa ALAT, please.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "What fish options do you have?",
+      "filipino": "Anong mga ulam na isda ang meron kayo?",
+      "transliteration": "ANong mga U-lam na IS-da ang ME-ron kaYO?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "Do you offer rice in smaller serving?",
+      "filipino": "Pwede po ba maliit na serving ng kanin?",
+      "transliteration": "PWEDE po ba MA-liit na SER-ving ng ka-NIN?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "Can I try the house special?",
+      "filipino": "Pwede ko bang subukan ang special ng bahay?",
+      "transliteration": "PWEDE ko bang SU-bukan ang spe-SYAL ng ba-HAY?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "Is there a waiting list for orders?",
+      "filipino": "May pila ba, o mabilis lang ang pagkuha ng order?",
+      "transliteration": "May PIla ba, o MAbilis lang ang pag-kuHA ng OR-der?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I’m allowed to take up room.",
+      "filipino": "Pinapayagan akong maglaan ng puwang.",
+      "transliteration": "Pinapayagan AKO na MAGLAAN ng Puwang.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I’ll be brave for one moment.",
+      "filipino": "Maging matapang ako sandali lang.",
+      "transliteration": "Maging maTAPANG ako SANdi lang.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I choose progress, not pressure.",
+      "filipino": "Pinipili ko ang pag-unlad, hindi ang pressure.",
+      "transliteration": "Pi-piLi ko ang pag-UNlad, hin-di ang PRESsure.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "My boundaries protect my peace.",
+      "filipino": "Ang mga hangganan ko ay nagbabantay sa kapayapaan ko.",
+      "transliteration": "Ang MGA hanGGA-nan ko ay nagBABantay sa kaPAYapa-an ko.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I can ask, then act right away.",
+      "filipino": "Hihingi ako ng tulong, tapos kikilos agad.",
+      "transliteration": "Hihingi aKO ng tuLONG, ta-pos KIKilos aGAD.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I’ll start, even if it’s awkward.",
+      "filipino": "Sisimsimulan ko kahit medyo awkward.",
+      "transliteration": "Si-siMSIMulan ko KAHIT me-dyo AWkward.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I speak up, then breathe.",
+      "filipino": "Sasalita ako, tapos hihinga.",
+      "transliteration": "SA-saLITA ako, ta-pos hiHInga.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I start the kettle, quietly.",
+      "filipino": "Inuumpisahan ko ang kalan, nang tahimik.",
+      "transliteration": "Inuumpisahan ko ang kalan, nANG tahimik.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I check my calendar and notes.",
+      "filipino": "Sinusuri ko ang kalendaryo at mga notes.",
+      "transliteration": "SiNUSURI ko ang kalendaryo at mga notes.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I wipe down my desk neatly.",
+      "filipino": "Linilinis ko ang mesa ko, maayos.",
+      "transliteration": "LiNILINIS ko ang mesa ko, maayos.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I take a moment to pray.",
+      "filipino": "Sandali akong nagdarasal.",
+      "transliteration": "SandAli akong nagdarasal.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I open my window for fresh air.",
+      "filipino": "Binubuksan ko ang bintana para sa sariwang hangin.",
+      "transliteration": "BiNUBUKSAN ko ang bintana para sa sariwang hangin.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I put my dishes in the sink.",
+      "filipino": "Inilalagay ko muna ang plato sa lababo.",
+      "transliteration": "InIla-lagay ko muna ang plato sa labaBO.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I grab my ID before heading out.",
+      "filipino": "Kukunin ko muna ang ID ko bago umalis.",
+      "transliteration": "KUkuha in ko muna ang ID ko bago umalis.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I feel at ease with you.",
+      "filipino": "Komportable ako sa piling mo.",
+      "transliteration": "KOMPORTABLE ako sa piling mo.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "My heart is pounding right now.",
+      "filipino": "Kumatok nang malakas ang dibdib ko ngayon.",
+      "transliteration": "KUMATOK nang MALAKAS ang DIBdib ko NGAYON.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I’m feeling irritated by the noise.",
+      "filipino": "Naiirita ako sa ingay.",
+      "transliteration": "NAIIRITA ako sa INGAY.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I can’t shake this uneasy feeling.",
+      "filipino": "Hindi ko maalis ang kabalisahang ito.",
+      "transliteration": "HINDI ko MAALIS ang kabalISAHANG ito.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I’m proud, but also a bit nervous.",
+      "filipino": "Masaya ako, pero kinakabahan din ako.",
+      "transliteration": "MASaya ako, pero KINAKABAHAN din ako.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I feel hurt, and I need space.",
+      "filipino": "Nasasaktan ako, at kailangan ko ng konting puwang.",
+      "transliteration": "NASASAKTAN ako, at KAILANGAN ko ng konting PUWANG.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "Honestly, I’m worried about you.",
+      "filipino": "To be honest, nag-aalala ako sa’yo.",
+      "transliteration": "To be HONEST, nag-AALALA ako SA-yo.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I make space for quiet joy",
+      "filipino": "Gumagawa ako ng espasyo para sa tahimik na kaligayahan.",
+      "transliteration": "GU-mum-ah-wa a-KO ng ESPA-syo pa-ra sa ta-HI-mik na ka-LI-ga-HA-an.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I notice beauty in everyday corners",
+      "filipino": "Napapansin ko ang ganda sa mga araw-araw na sulok.",
+      "transliteration": "na-pa-pa-Nsin ko ang GAN-da sa mga a-RAW-aRAW na SU-lok.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I let compliments land on me",
+      "filipino": "Hinahayaan kong tumama sa akin ang mga papuri.",
+      "transliteration": "HIN-ha-ha-yaan kong tu-ma-ma sa a-KIN ang mga pa-PU-ri.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I choose joy when I unplug",
+      "filipino": "Pinipili ko ang kaligayahan kapag nagdi-disconnect ako.",
+      "transliteration": "pi-ni-PI-li ko ang ka-LI-ga-HA-an ka-pa-ger nag-di-dis-KONNEK ako.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "A cozy sweater instantly helps",
+      "filipino": "Isang kumot sweater ang agad na nakaka-tulong.",
+      "transliteration": "i-SANG KU-mot swea-ter ang a-GAD na na-ka-ka-TULONG.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I laugh at my own quirks",
+      "filipino": "Natatawa ako sa mga kakaiba kong ugali.",
+      "transliteration": "na-ta-ta-wa a-KO sa mga ka-ka-i-bang u-ga-LI.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T10:04:41.506779"
+    },
+    {
+      "english": "I text back, then breathe",
+      "filipino": "Sumasagot ako, tapos humihinga ako.",
+      "transliteration": "SU-ma-sa-Sagot a-KO, ta-pos hu-mi-HI-ga a-KO.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T10:04:41.506779"
     }
   ],
-  "last_updated": "2026-12-17T10:33:41.500926"
+  "last_updated": "2026-12-18T10:04:41.506779"
 }
