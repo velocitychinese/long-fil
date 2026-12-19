@@ -31719,7 +31719,399 @@
       "transliteration": "PWede ba PUro barya lang ang bAYad?",
       "category": "Public Transportation",
       "generated_at": "2026-12-18T22:51:35.981603"
+    },
+    {
+      "english": "Is the sky turning gray already?",
+      "filipino": "Nagiging kulay abo na ba ang langit?",
+      "transliteration": "Nah-gi-ging KU-lay a-bo na ba ang LANG-it?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "That cloud cover is thick, huh?",
+      "filipino": "Ang kapal ng ulap, no?",
+      "transliteration": "Ang ka-pál ng u-láp, no?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I think it might mist later.",
+      "filipino": "Sa tingin ko, magkakambayo nang kaunti mamaya.",
+      "transliteration": "Sa TIN-ing ko, mag-ka-kaMBA-yo nang kaun-ti ma-MA-ya.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Do you hear the wind thumping?",
+      "filipino": "Naririnig mo ba ang hangin, parang may kumakatok?",
+      "transliteration": "Na-ri-RI-g mo ba ang han-GIN, pa-ra-ng may ku-ma-ka-TOK?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "It feels like rain is coming soon.",
+      "filipino": "Parang may paparating na ulan.",
+      "transliteration": "Pa-ra-ng may pa-pa-RÁ-ting na u-lán.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Can you smell the ocean air today?",
+      "filipino": "Naamoy mo ba ang amoy ng dagat ngayon?",
+      "transliteration": "Na-a-MOY mo ba ang a-moy ng DA-gat NGAY-on?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "My car’s windshield is fogging up.",
+      "filipino": "Nafufog ang windshield ng sasakyan ko.",
+      "transliteration": "Na-fu-FÓG ang WINDSHIELD ng sa-sa-kYÁN ko.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Can we grab coffee and talk?",
+      "filipino": "Maaari ba tayong magkape at mag-usap?",
+      "transliteration": "Maaari BA tayong mag-KApe at mag-USAP?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I want to date you, seriously.",
+      "filipino": "Gusto kitang ligawan, nang seryoso.",
+      "transliteration": "GusTO KItaNGl ligAWAn, nang seRYOso.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "What kind of affection do you like?",
+      "filipino": "Anong klase ng pagmamahal ang gusto mo?",
+      "transliteration": "A-nong KLAse ng pag-MA-HAL ang gusTO mo?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Tell me, what turns you on?",
+      "filipino": "Sabihin mo, ano ang nakaka-akit sa iyo?",
+      "transliteration": "SaBIhin mo, a-no ang na-ka-ka-AKIT sa Iyo?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I like your quiet confidence, too.",
+      "filipino": "Gusto ko rin ang tahimik mong kumpiyansa.",
+      "transliteration": "GusTO KO rin ang ta-hiMIK mong kunFIan-sa.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Can we watch something, just us?",
+      "filipino": "Puwede ba tayong manood ng kahit ano, tayo lang?",
+      "transliteration": "PUwede BA tayong ma-NOod ng kahit ANo, TAyo lang?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I love how you handle stress.",
+      "filipino": "Ang galing mo kung paano mo hinahawakan ang stress.",
+      "transliteration": "Ang GAling mo kung PAano mo hi-na-haWAKan ang stRES.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I start with one clear action.",
+      "filipino": "Magsimula ako sa isang malinaw na aksyon,",
+      "transliteration": "MAG simula AKO sa ISANG malinaw na AKSION, magniniGASAK",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Motivation or not, I still go.",
+      "filipino": "Baka walang motibasyon, pero pupunta pa rin ako,",
+      "transliteration": "BAKA WALANG motiBASYON, pero pupunTA pa RIN aKO,",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I’m the kind of person who tries.",
+      "filipino": "Ako yung uri ng taong sumusubok,",
+      "transliteration": "aKO yung uRI ng aNTA ng suSUmo bok,",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I make room for effort today.",
+      "filipino": "Naglalaan ako ng espasyo para sa pagsisikap ngayong araw,",
+      "transliteration": "nagLaLAAN ako ng esPASyo paRA sa paGsiSIKAP ngayONG aRAW,",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "When it’s hard, I get curious.",
+      "filipino": "Kapag mahirap, ginagawang curiosity ko muna,",
+      "transliteration": "KAPag MAHi rap, giNAgaWANG cuRIOsiTY ko muNA,",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I choose progress in real time.",
+      "filipino": "Pinipili ko ang pag-usad habang nangyayari,",
+      "transliteration": "piNIPiLI ko ang pagU SAD haBANG naNGYAYARI,",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Today I work, not just plan.",
+      "filipino": "Ngayon nagtatrabaho ako, hindi lang nagpaplano,",
+      "transliteration": "NGAYon naGtaTRABAHO aKO, hinDI lang nagPaPLANO,",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Morning, family, breakfast is almost ready.",
+      "filipino": "Magandang umaga, pamilya, halos handa na ang almusal.",
+      "transliteration": "Magandang UMAGA, PAMILYA, HAlos HANDA NA ang ALmusal.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Can we share chores for the week?",
+      "filipino": "Pwede ba nating hatiin ang mga gawain ngayong linggo?",
+      "transliteration": "PWede ba nating HATIin ang mga GAWAIN ngayong LINGGO?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Shoes off, please, before you come in.",
+      "filipino": "Hubarin ang sapatos, ha, bago ka pumasok.",
+      "transliteration": "HUbarin ang sapatos, HA, bago ka pumasok.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I’ll set the table, you handle drinks.",
+      "filipino": "Ako na ang mag-aayos ng mesa, ikaw na ang bahala sa inumin.",
+      "transliteration": "Ako na ang MAG-aayos ng MESA, IKAW na ang BAHALA sa INumin.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Let’s make a small bedtime routine together.",
+      "filipino": "Gawin natin ang isang simpleng gawain bago matulog magkasama.",
+      "transliteration": "Gawin natin ang isang SIMpleng GAwaing bago MATulog magkasama.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I’ll water the plants, you rest a bit.",
+      "filipino": "Didiligan ko ang mga halaman, ikaw magpahinga muna sandali.",
+      "transliteration": "DiDiLIGan ko ang mga HALAMan, ikaw magpahinga MUNA sandali.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "After school, tell me how it went.",
+      "filipino": "Pag-uwi mo galing school, kwento mo sa akin kung kumusta.",
+      "transliteration": "Pag-UWI mo GAling school, KWENTO mo sa akin kung KUmustA.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I do it again, no fanfare.",
+      "filipino": "Gagawin ko ulit, kahit walang nakakakita.",
+      "transliteration": "GAGAWIN ko ulit, kahit walang NAKAKAKITA.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I commit to the process today.",
+      "filipino": "Ipinapangako ko sa proseso, hindi lang sa resulta, ngayon.",
+      "transliteration": "IpinapangAKO ko sa PROSESO, hindi lang sa RESULTA, NGAYON.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Small progress still counts, right now.",
+      "filipino": "Kahit konti ang galaw, binibilang pa rin iyon.",
+      "transliteration": "KAHIT konti ang GALAW, BINIBILANG pa rin iyon.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I keep my pace steady, not fast.",
+      "filipino": "Pinapanatili ko ang bilis, hindi yung pagmamadali.",
+      "transliteration": "PinapanATILI ko ang BILIS, hindi yung pagmamADALI.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "When plans fail, I re-plan calmly.",
+      "filipino": "Kapag bumagsak ang plano, muling nag-aayos ako nang mahinahon.",
+      "transliteration": "Kapag BUMAGSAK ang PLANO, MULING nag-aAAYOS ako nang MAHINAHON.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I show up for my future self.",
+      "filipino": "Nagpapakita ako para sa sarili ko sa hinaharap.",
+      "transliteration": "NagpapAPlanta ako para sa SARILI ko sa hINAHARAP.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I ask for help, then try again.",
+      "filipino": "Humihingi ako ng tulong, tapos susubukan ko ulit.",
+      "transliteration": "HUMIHINGI ako ng TULONG, TAPOS SUSUBUKAN ko ulit.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I feel dizzy, please stay with me.",
+      "filipino": "Nahihilo ako, manatili ka muna sa akin.",
+      "transliteration": "NahIhilo akO, manatili ka mUna sa akin.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Check my pupils, please.",
+      "filipino": "Tingnan mo ang mga mata ko, pakiusap.",
+      "transliteration": "TingnAn mo ang mgA mata ko, pakIusap.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I might be having a stroke.",
+      "filipino": "Baka nagkakaroon ako ng stroke.",
+      "transliteration": "BakA nagkakaroon ako ng stroke.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Ask them to get an AED.",
+      "filipino": "Pakiusap, kumuha kayo ng AED.",
+      "transliteration": "PakIusap, kumuha kayo ng AED.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I have hives all over my body.",
+      "filipino": "May pantal ako sa buong katawan.",
+      "transliteration": "May pAntal ako sa buOng kAtawan.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I swallowed something and it hurts.",
+      "filipino": "Nabilunok ko, pero masakit.",
+      "transliteration": "NabilUnok ko, pero masakIt.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I’m choking, I can’t talk.",
+      "filipino": "Nabubulunan ako, hindi ako makapagsalita.",
+      "transliteration": "Nabubulunan akO, hindi ako makapagsalita.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Warm up, then find my rhythm.",
+      "filipino": "Mag painit muna, saka ko hanapin ang rhythm ko.",
+      "transliteration": "Mag paiNIT muna, saka ko haHANAP ang RITHm ko.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Hydrate now, not when I’m thirsty.",
+      "filipino": "Uminom muna ng tubig, hindi pag nauuhaw na ako.",
+      "transliteration": "Uminom muna ng TUbig, hinDI pag nauuHAw na ako.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I train my grip for real life.",
+      "filipino": "Ini-eehersisyo ko ang lakas ng kapit para sa totoong buhay.",
+      "transliteration": "InEIeherSISyo ko ang LAkas ng kaPIT para sa TUtooNG buhay.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Form first, then let it burn.",
+      "filipino": "Unahin ang tamang galaw, saka hayaan itong sumunog.",
+      "transliteration": "UHAin ang taMANG galaW, saka haHayaang iTOng suMUNOG.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I keep my hips steady.",
+      "filipino": "Pinananatili kong steady ang balakang ko.",
+      "transliteration": "PinaNANatili kong STEdy ang baLAking ko.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Short breaks keep my focus.",
+      "filipino": "Maikling pahinga ang nagbibigay ng focus ko.",
+      "transliteration": "MAikling paHiNGA ang nagbibigay ng foCUS ko.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I stretch after, not before heavy sets.",
+      "filipino": "Nag-a-stretch ako pagkatapos, hindi bago ang mabibigat na set.",
+      "transliteration": "Nag-aSTRETCH ako PAkatapos, hinDI BAGO ang maBIbigat na set.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "You matter, even in small ways.",
+      "filipino": "Mahalaga ka, kahit sa maliliit na paraan.",
+      "transliteration": "MAHAlaga KA, kahit sa maliliit na PAANan.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "Let’s talk, no pressure at all.",
+      "filipino": "Usap tayo, walang pressure kahit kaunti.",
+      "transliteration": "uSAp TAYo, WALang presSYa kahit KUNti.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I won’t interrupt, go at your pace.",
+      "filipino": "Hindi ako makikialam, sa sarili mong bilis lang.",
+      "transliteration": "HinDi aKO makikIALam, sa saRIli mong BIis lang.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I’ll stand with you, fully.",
+      "filipino": "Nandito ako para sa’yo, buong-buo.",
+      "transliteration": "NanDIto aKO para saYO, BUONG-buO.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "That sounds hard, I believe you.",
+      "filipino": "Nakakabigat iyon, naniniwala ako sa’yo.",
+      "transliteration": "NAKakaBIgat iYAN, naNINIwala aKO saYO.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "I can listen while you sort it out.",
+      "filipino": "Makikinig ako habang inaayos mo ito.",
+      "transliteration": "maKIkiNIG aKO habang iNAaayos mo iTO.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T09:40:11.568875"
+    },
+    {
+      "english": "You did your best, and I see that.",
+      "filipino": "Ginawa mo ang lahat, at nakikita ko iyon.",
+      "transliteration": "GiNAwa mo ang LAHAT, at nakikita ko iYAN.",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T09:40:11.568875"
     }
   ],
-  "last_updated": "2026-12-18T22:51:35.981603"
+  "last_updated": "2026-12-19T09:40:11.568875"
 }
