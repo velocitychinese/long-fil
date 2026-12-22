@@ -32895,7 +32895,399 @@
       "transliteration": "TuPDin ang mga panGAko sa iyong hiNahaRAP.",
       "category": "Inspiration",
       "generated_at": "2026-12-21T11:14:54.155777"
+    },
+    {
+      "english": "Can I get a small iced latte?",
+      "filipino": "Maaari ba akong kumuha ng maliit na iced latte?",
+      "transliteration": "MAaari ba aKong kuMUHA ng maSIit na iced LAH-teh?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Do you offer oat milk instead?",
+      "filipino": "Nag-aalok ba kayo ng oat milk sa halip?",
+      "transliteration": "NaGAaalok ba kayo ng oat milk sa haLIP?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Is the bread made this morning?",
+      "filipino": "Yung tinapay ba ay ginawa ngayong umaga?",
+      "transliteration": "YUNG tiNApay ba ay GInaWA NGAYong uMAga?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "What time does the bakery open?",
+      "filipino": "Anong oras kayo nagbubukas ng panaderya?",
+      "transliteration": "ANoNG oRAS kayo nagBUbuKas ng paNAdeRYa?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Can I get a turkey sandwich here?",
+      "filipino": "Maaari ba akong kumuha ng turkey sandwich dito?",
+      "transliteration": "MAaari ba aKong kuMUHA ng TURkey SANdwich diTO?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Do you have savory pastries, too?",
+      "filipino": "Mayroon din ba kayong mga savory na pastries?",
+      "transliteration": "MaRUROn din ba kayoNG mga SAVory na paSTRIES?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Can I warm this pastry for me?",
+      "filipino": "Pwede ba ninyong i-init ang pastry na ito?",
+      "transliteration": "PWEde ba NIyoNG i-iNIT ang paSTRIES na iTO?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Shoulders down, jaw unclench.",
+      "filipino": "Ibaba ang balikat, relaksin ang panga.",
+      "transliteration": "EEbAba ang balikAT, reLAKSin ang pAnga.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "I match my energy to the moment.",
+      "filipino": "Inaayon ko ang lakas ko sa kasalukuyan.",
+      "transliteration": "inAAYon KO ang lakAs ko sa kasalUKuyan.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "I ground with both senses, now.",
+      "filipino": "Iniuugat ko ang sarili sa damdamin at paningin ngayon.",
+      "transliteration": "iniUUGat ko ang SARili sa DAMdamin at paninIGin NGayon.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Pause, then choose the next right thing.",
+      "filipino": "Huminto muna, pagkatapos piliin ang susunod na tama.",
+      "transliteration": "huMINto muNA muna, taPagkat piLIin ang susunod na taMA.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "I let urgency pass like weather.",
+      "filipino": "Hayaan kong dumaan ang pagka-urgent, parang panahon.",
+      "transliteration": "haYaan kong dumAAn ang pagka-uRjent, paRAng panaHOn.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "I unclutter my thoughts, bit by bit.",
+      "filipino": "Pinapakalma ko ang isip, hakbang-hakbang.",
+      "transliteration": "pinaPAnKALMA ko ang ISip, haKBAng-haKBAng.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "I take two minutes to reset my body.",
+      "filipino": "Kumuha ako ng dalawang minuto para i-reset ang katawan ko.",
+      "transliteration": "kuMUha aK ng DAwaNg miNuto paRA i-reset ang kaTOtaN gO.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Do you have rooms near the elevator?",
+      "filipino": "Mayroon ba kayong mga kuwarto malapit sa elevator?",
+      "transliteration": "Mayroon ba kayong mga KUWA RTO malapit sa ELEVaytor?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Can I get a room with a balcony?",
+      "filipino": "Maaari ba akong makakuha ng kuwarto na may balkonahe?",
+      "transliteration": "Ma aari ba aKONG maKUKUHA ng KUWA RTO na may balKO na he?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Is there a kettle and coffee in-room?",
+      "filipino": "May takure ba at kape sa loob ng kuwarto?",
+      "transliteration": "May TAKU RE ba at kaPE sa loob ng KUWA RTO?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "How much is the deposit for check-in?",
+      "filipino": "Magkano po ang deposit bago mag-check in?",
+      "transliteration": "MaGKa no po ang de PO sit ba GO mag-chek IN?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Can I pay in cash at the desk?",
+      "filipino": "Pwede po bang cash ang payment sa reception?",
+      "transliteration": "Pwede po bang cash ang pay MENT sa re SEP shon?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Is there hot water in the shower?",
+      "filipino": "May mainit ba talagang tubig sa shower?",
+      "transliteration": "May maiNIT ba taLAGA namg tuBIG sa SHOwer?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Can I have a late checkout, please?",
+      "filipino": "Pwede po ba akong mag-request ng late checkout?",
+      "transliteration": "Pwede po ba aKONG mag re KUEST ng late CHEK out?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Ask about the kasal tradition customs.",
+      "filipino": "TANONG ka tungkol sa mga kaugalian sa kasal.",
+      "transliteration": "TA- nong ka TU NGOL sa mga kaugalian sa ka sal.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Learn the polite terms before you speak.",
+      "filipino": "Matutong gumamit ng po at opo muna.",
+      "transliteration": "Ma TU tong gu MI hit ng po at O po mu na.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Join a baptism, bring a small card.",
+      "filipino": "Samahan ang binyag, magdala ng munting card.",
+      "transliteration": "Sa ma han ang bi NYAG, ma ga da la ng MU nting card.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Offer to help fold church cloths.",
+      "filipino": "Mag-alok tumulong magtiklop ng tela sa simbahan.",
+      "transliteration": "MaG-a lok tu MULONG mag TI klop ng te la sa sim ba han.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Bring a book for the kids’ Sunday school.",
+      "filipino": "Magdala ng libro para sa Sunday school ng mga bata.",
+      "transliteration": "Ma ga da la ng LI bro pa ra sa SUN day school ng mga ba ta.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Keep your voice low during rituals.",
+      "filipino": "Pakiusap, panatilihing mahina ang boses sa ritwal.",
+      "transliteration": "Pa kiu sap, pa na ti lihing ma HI na ang BO ses sa RI twal.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Help string lanterns for the night market.",
+      "filipino": "Tumulong maglagay ng parol sa palengke sa gabi.",
+      "transliteration": "Tu MU long mag la gay ng pa roL sa pa leng ke sa ga bi.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "I forgive myself, then continue.",
+      "filipino": "Pinapatawad ko ang sarili ko, at nagpapatuloy ako.",
+      "transliteration": "Pinapatawad KO ang saRIli ko, at nagpapaTUloy aKO.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "I make space for a fresh start.",
+      "filipino": "Gumagawa ako ng puwang para sa bagong simula.",
+      "transliteration": "Gumagawa aKO ng PUwang paRA sa BAgong simula.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "I choose kindness in my tone.",
+      "filipino": "Pinipili ko ang kabaitan sa tono ng pananalita ko.",
+      "transliteration": "PiNIPILI ko ang kaBIHAn sa tono ng paNAlaRIta ko.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "I breathe first, then decide.",
+      "filipino": "Humihinga muna ako bago ako magpasya.",
+      "transliteration": "HuMIhinga muNA aKO bago aKO magpaSYA.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Today, I do what matters most.",
+      "filipino": "Ngayon, ginagawa ko muna ang pinakamahalaga.",
+      "transliteration": "NGAYon, gINAgaWa ko muNA ang pinakamaHAlaGa.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "My body is home, I listen.",
+      "filipino": "Ang katawan ko ay tahanan, nakikinig ako.",
+      "transliteration": "Ang KAtaWAN ko ay taHANan, naKIKIniG aKO.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "I slow down, and I feel safe.",
+      "filipino": "Pinapabagal ko, para pakiramdam ko ligtas ako.",
+      "transliteration": "PiNAPABagal ko, paRA paKIramdam ko LIGtas aKO.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "You make friendship feel effortless.",
+      "filipino": "Ginagawang madali ang pagkakaibigan.",
+      "transliteration": "GI-nag-aA-wa-a ng da ma-li ang paG-kaka-biGAN.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "You inspire me to be better.",
+      "filipino": "Inu-uudyukan mo akong maging mas mabuti.",
+      "transliteration": "I-nu-U-uudyU-kan mo a-kong maging mas ma-BU-ti.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "We vibe, even after tough days.",
+      "filipino": "Kahit mabibigat ang araw, tuloy pa rin ang good vibes natin.",
+      "transliteration": "KAHIT ma-biBIgat ang aRAW, tu-luy pa rin ang good VIBES naTIN.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Your loyalty shows in small ways.",
+      "filipino": "Ramdam ang katapatan mo sa maliliit na paraan.",
+      "transliteration": "RAM-dam ang ka-ta-pa-tan mo sa ma-li-LIIT na pa-a-RAAN.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "I appreciate how you keep it real.",
+      "filipino": "Pinahahalagahan ko kung paano mo sinasabing totoo.",
+      "transliteration": "pi-na-ha-hA-halAG-an ko kung pa-a-no mo si-na-sa-BING TOO-too.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "You help me laugh at myself.",
+      "filipino": "Tinatawanan mo ako, nang hindi ako minamaliit.",
+      "transliteration": "ti-na-TA-wa-nan mo a-ko, nang hin-di a-ko mi-na-ma-LIIT.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "You’re the first call I make.",
+      "filipino": "Ikaw ang una kong tinatawagan.",
+      "transliteration": "I-koo ang U-na kong ti-na-ta-wa-gan.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Can you update me on that request?",
+      "filipino": "Maa-update mo ba ako sa request na iyon?",
+      "transliteration": "Ma-aaupdate mo ba ako sa rekwest na iyon?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "I need a hard copy for approval.",
+      "filipino": "Kailangan ko ng hard copy para sa pag-apruba.",
+      "transliteration": "Kailangan ko ng hard copy para sa pag-apruba.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Where’s the Wi-Fi password card?",
+      "filipino": "Nasaan ang Wi-Fi password card?",
+      "transliteration": "Nasaan ang Wi-Fi password card?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Could you fix this email thread?",
+      "filipino": "Pwede mo bang ayusin ang email thread na ito?",
+      "transliteration": "Pwede mo bang ayusin ang email thread na ito?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Please mute me during the meeting.",
+      "filipino": "Pak i-mute naman ako habang may meeting.",
+      "transliteration": "Pak i-mute naman ako habang may meeting.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Can we reschedule this to tomorrow?",
+      "filipino": "Pwede natin i-reschedule ito bukas?",
+      "transliteration": "Pwede natin i-reschedule ito bukas?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Who can approve this purchase order?",
+      "filipino": "Sino ang pwedeng mag-apruba ng purchase order na ito?",
+      "transliteration": "Sino ang pwedeng mag-apruba ng purchase order na ito?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Do you take walk-in patients?",
+      "filipino": "Tumanggap ba kayo ng walk-in na pasyente?",
+      "transliteration": "TuMAKKAP ba KAYO ng walk-IN na paSYENte?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "I’d like to book an appointment.",
+      "filipino": "Gusto ko po magpa-schedule ng appointment.",
+      "transliteration": "GUS to ko po mag-paSCHEDule ng APpointment.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Can you check my lab results?",
+      "filipino": "Maaari n’yo po bang i-check ang lab results ko?",
+      "transliteration": "MAAari N’yo po bang i-CHECK ang lab reSULTS ko?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "I need a blood test today.",
+      "filipino": "Kailangan ko po ng blood test ngayon.",
+      "transliteration": "KEA-lan gan ko po ng BLOOD test NGAYON.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Is this medicine safe for my kidneys?",
+      "filipino": "Ligtas ba sa kidney ko ang gamot na ito?",
+      "transliteration": "LIGtas ba sa KIDney ko ang gaMOT na iTO?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "What are common side effects?",
+      "filipino": "Ano ang mga karaniwang side effects?",
+      "transliteration": "ANO ang mga kaRANing side EFfects?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-22T10:48:26.363863"
+    },
+    {
+      "english": "Do you have generic versions?",
+      "filipino": "May generic ba kayong kapalit?",
+      "transliteration": "MAY GENeric ba kayong KA paLIT?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-22T10:48:26.363863"
     }
   ],
-  "last_updated": "2026-12-21T11:14:54.155777"
+  "last_updated": "2026-12-22T10:48:26.363863"
 }
