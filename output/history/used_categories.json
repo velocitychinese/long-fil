@@ -1411,7 +1411,39 @@
     {
       "category": "Celebrations & Parties",
       "date": "2026-12-24"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Perseverance",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Motivation",
+      "date": "2026-12-25"
     }
   ],
-  "last_updated": "2026-12-24T10:57:12.737107"
+  "last_updated": "2026-12-25T11:06:38.133011"
 }
