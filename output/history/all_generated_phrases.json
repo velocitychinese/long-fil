@@ -35639,7 +35639,399 @@
       "transliteration": "May but-ter kROH-san ba ka-yo?",
       "category": "Coffee Shop & Bakery",
       "generated_at": "2026-12-28T12:28:05.444010"
+    },
+    {
+      "english": "Ask elders about courtship traditions, politely.",
+      "filipino": "Kausapin ang mga nakatatanda tungkol sa panliligaw, nang magalang.",
+      "transliteration": "KAUSAPIN ang mga nakaTATANDA tungkol sa paNANLILIGAW, nang maGALANG.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Learn to make parol for Christmas.",
+      "filipino": "Matutong gumawa ng parol para sa Pasko.",
+      "transliteration": "MAKUTONG guMAWA ng paROL para sa PA SKO.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Bring candles for the dawn prayer.",
+      "filipino": "Magdala ng kandila para sa dasal sa madaling araw.",
+      "transliteration": "MAGDALA ng kanDILA para sa daSAL sa maDALI sa ARAW.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Help tidy the bahay-kubo courtyard.",
+      "filipino": "Tumulong maglinis ng bakuran ng bahay-kubo.",
+      "transliteration": "TU MULONG magLINIS ng BA KURAN ng BA HAY-kuBO.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Offer a simple smile to the choir.",
+      "filipino": "Ngumiti lang sa mga kumakanta sa koro.",
+      "transliteration": "NGU MITI lang sa mga kuMAKANTA sa KO RO.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Join the search for pamamanhikan moments.",
+      "filipino": "Sumama sa mga paghahanda sa pamamanhikan.",
+      "transliteration": "SU MAMA sa mga pagH AHANDA sa paMAM aNI kan.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Bring rice for the community feeding.",
+      "filipino": "Magdala ng bigas para sa pagtutulungan sa pagpapakain.",
+      "transliteration": "MAGDALA ng BI GAS para sa pagTUTU longAN sa pag PAPAKAIN.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I take one thing at a time.",
+      "filipino": "Isang bagay lang muna ang unahin ko.",
+      "transliteration": "iSANG baGYAK lang muNA ang unAhIn ko",
+      "category": "Positive Life",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I notice good moments, even briefly.",
+      "filipino": "Pinapansin ko ang magagandang sandali, kahit saglit.",
+      "transliteration": "piNAPansin ko ang maGAgang SAnDALI, KAHIT sagLIT",
+      "category": "Positive Life",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I make decisions gently, not in panic.",
+      "filipino": "Nagpapasya ako nang mahinahon, hindi sa gulat.",
+      "transliteration": "nagpapA5YA ako nang mahiHON, hinDI sa gULat",
+      "category": "Positive Life",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I reach out, instead of shutting down.",
+      "filipino": "Umaabot ako sa iba, imbes na maglaho.",
+      "transliteration": "umaAboT ako sa iBA, imBES na magLAho",
+      "category": "Positive Life",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I say yes to what fits my values.",
+      "filipino": "Oo ang pinipili ko sa mga bagay na tugma sa halaga ko.",
+      "transliteration": "oo ang pinipiLI ko sa mga baGAY na tUgmA sa HAlaGa ko",
+      "category": "Positive Life",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I choose rest before I burn out.",
+      "filipino": "Pinipili kong magpahinga bago ako maubos.",
+      "transliteration": "piniPili kong magpAhiNga bago aKo maUBos",
+      "category": "Positive Life",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I unclench my jaw, soften my mind.",
+      "filipino": "Inuuna ko ang pagrerelax ng panga, pinapalambot ang isip.",
+      "transliteration": "iNUuNa ko ang pagrerelax ng PANga, piNapalAMbot ang iSip",
+      "category": "Positive Life",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I choose today’s outfit carefully.",
+      "filipino": "Pinipili ko nang maingat ang susuotin ko ngayon.",
+      "transliteration": "pinipili ko nang MAINGAT ang susuotin ko ngayon",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I listen to the news briefly.",
+      "filipino": "Makikinig muna ako sa balita nang saglit.",
+      "transliteration": "MAKikinig muna ako sa BAliTAng SAGlit",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I feed my pet with love.",
+      "filipino": "Pinapakain ko ang alaga ko nang may pagmamahal.",
+      "transliteration": "pinapaKAIn ko ang ALAga ko nang may pag-mamaHÁL",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I take out the trash early.",
+      "filipino": "Inaalis ko agad ang basurahan bago lumakas ang araw.",
+      "transliteration": "iNAaLIS ko AGA d ang baSURaHAn bago LUMAkas ang aRAW",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I water my plants before work.",
+      "filipino": "Dinidiligan ko muna ang mga halaman bago ako umalis.",
+      "transliteration": "diNIDILIgan ko muna ang mga HAnyaLAn bago ako uMALIS",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I check my bag for essentials.",
+      "filipino": "Sinusuri ko ang bag ko kung kumpleto ang gamit ko.",
+      "transliteration": "siNUSUri ko ang BAG ko kung kuMpleto ang gaMÍT ko",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I pack my lunch, then calm down.",
+      "filipino": "Ina-pack ko ang baon ko, tapos humihinga muna ako nang mahinahon.",
+      "transliteration": "iNA-pack ko ang BAon ko, taPOS HUmihinga muna ako nang maHiNON",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Unclench your forehead, just notice.",
+      "filipino": "Paliitin ang kunot sa noo, at mapansin lang.",
+      "transliteration": "PaLIitin ang KUnot sa NOo, at maPansin lang.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Feel your feet, press and release.",
+      "filipino": "Ramdam ang talampakan, itulak at bitawan.",
+      "transliteration": "RaMdam ang taLampa kan, ituLAK at biTAdwan.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Relax your fingers, let them sway.",
+      "filipino": "I-relax ang mga daliri, hayaan silang umindayog.",
+      "transliteration": "I-reLAX ang mga daLIRi, hayaang siLang uminDAYog.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Let thoughts pass like passing clouds.",
+      "filipino": "Hayaan ang mga saloobin na dumaan lang, parang ulap.",
+      "transliteration": "HaYAan ang mga saLOobin na duMAan lang, parANG ulap.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Soften your pace, walk like listening.",
+      "filipino": "Pabagalin nang bahagya ang lakad, maglakad na parang nakikinig.",
+      "transliteration": "PaBAGalin nang baHAGya ang laKAD, magLAKad na parANG naKiKiNIG.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Before you answer, pause and breathe.",
+      "filipino": "Bago sumagot, huminto sandali at huminga.",
+      "transliteration": "BAgo suSAgot, huMINto SANdali at huMInga.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Notice sound, then return to breath.",
+      "filipino": "Mapansin ang tunog, pagkatapos bumalik sa paghinga.",
+      "transliteration": "MaPansin ang TUnog, pagkatapos bumALik sa paGHiNGA.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I step outside, just for air.",
+      "filipino": "Lumabas ako, para lang huminga.",
+      "transliteration": "luMABAS ako, para lang huHINGA.",
+      "category": "Happiness",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I thank my body for doing its best.",
+      "filipino": "Pinapasalamat ko ang katawan ko sa effort.",
+      "transliteration": "pinaPaSALAmat ko ang KAtaWAN ko sa EFOrt.",
+      "category": "Happiness",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I unclutter one small thing right now.",
+      "filipino": "Nililinis ko muna ang isang maliit na gulo.",
+      "transliteration": "niLiLiNIS ko MUna ang ISang maliit na guLO.",
+      "category": "Happiness",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I drink slowly, and taste the moment.",
+      "filipino": "Dahan-dahan akong uminom, nararamdaman ko.",
+      "transliteration": "daHAN-daHAN aKONG uMINOM, naRARAmdaMAn ko.",
+      "category": "Happiness",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I say no kindly, and it helps.",
+      "filipino": "Marunong akong tumanggi nang may kabaitan.",
+      "transliteration": "maRUNong aKong tuMANgi nang may kaBAITan.",
+      "category": "Happiness",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I let my phone rest for an hour.",
+      "filipino": "Pinapahinga ko muna ang phone ko sa loob ng isang oras.",
+      "transliteration": "piNAPahinga ko MUna ang PHONE ko sa loob ng iSANG OOras.",
+      "category": "Happiness",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I text, then I stop overthinking.",
+      "filipino": "Nagme-message ako, tapos hihinto na ang pag-iisip nang sobra.",
+      "transliteration": "nagME-meSSage aK0, taPOS hiHiNTO na ang pag-iISIP nang SOobra.",
+      "category": "Happiness",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "How can I check my balance?",
+      "filipino": "Paano ko po ma-check ang balanse?",
+      "transliteration": "Paano KO po ma-CHek ang BA-lanse?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Where do I pay my loan?",
+      "filipino": "Saan po ako magbabayad ng loan ko?",
+      "transliteration": "Saan PO ako mag-ba-BAYAD ng LO-an ko?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I want a statement for this month.",
+      "filipino": "Gusto ko po ng statement para sa buwang ito.",
+      "transliteration": "GUS-to ko PO ng STA-tement para sa BU-wang ito.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Can you explain my bank charges?",
+      "filipino": "Pwede ninyong ipaliwanag ang mga charges ko?",
+      "transliteration": "PWE-de NI-nyong i-pa-LI-wan-ag ang mga CHAR-ges ko?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "How do I request a bank reference?",
+      "filipino": "Paano po ako makakapag-request ng bank reference?",
+      "transliteration": "PaANO po ako ma-ka-ka PAG-re-quest ng bank RE-furence?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I need to report suspicious activity.",
+      "filipino": "Kailangan kong i-report ang kahina-hinalang aktibidad.",
+      "transliteration": "KAI-la-ngan kong i-re-PORT ang ka-hi-NA-hinalang ak-tib-i-DAD.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Can I set limits for my debit card?",
+      "filipino": "Maaari ba akong mag-set ng limit para sa debit card?",
+      "transliteration": "MAA-a-ri ba a-KONG mag-SET ng li-mit para sa DE-bit card?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Do you have promos right now?",
+      "filipino": "May promo ba kayo ngayon?",
+      "transliteration": "May PROMO ba kayo NGAYON?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Is there a discount for repeat buyers?",
+      "filipino": "May discount ba para sa mga bumabalik?",
+      "transliteration": "May DISCOUNT ba para sa mga BUmoBALIK?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Do you have cheaper sizes available?",
+      "filipino": "May mas abot-kayang size ba kayo?",
+      "transliteration": "May MAS abot-KAyang SIZE ba kayo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "What’s the price for one piece?",
+      "filipino": "Magkano po ito bawat piraso?",
+      "transliteration": "MAGKANO po ITO bawat PIRASO?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Does this include free samples?",
+      "filipino": "Kasama ba dito ang free sample?",
+      "transliteration": "KASAMA ba DITO ang FREE SAMPLE?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Do you offer gift wrapping services?",
+      "filipino": "May pambalot ba kayo na pangregalo?",
+      "transliteration": "May PAMBALOT ba kayo na pang-REGALO?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Can I return it if it’s wrong?",
+      "filipino": "Pwede ba itong ibalik kung may sira?",
+      "transliteration": "PWede ba itong IBALIK kung may SIRA?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "What come with this set meal?",
+      "filipino": "Ano ang kasamang kasama sa set meal na ito?",
+      "transliteration": "Ano ang KASAMANG kasali sa set meal na ITO?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "I want it extra hot, please.",
+      "filipino": "Gusto ko po itong sobrang mainit.",
+      "transliteration": "Gusto ko po itong SOBRANG maINIT.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Can I add rice, no charge?",
+      "filipino": "Pwede po bang dagdagan ng kanin, libre na?",
+      "transliteration": "Pwede po bang DADAGAN ng KANIN, libre na?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Do you have a soup starter?",
+      "filipino": "Mayroon ba kayong pang-sabaw na starter?",
+      "transliteration": "Mayroon ba kayong pang-SABAW na starter?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "What’s the best combo for two?",
+      "filipino": "Ano ang pinakamagandang pagpapares para sa dalawa?",
+      "transliteration": "Ano ang pinakamagandang pagpapaRES para sa DALAWA?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Can I see the specials today?",
+      "filipino": "Pwede ko po bang makita ang mga special ngayon?",
+      "transliteration": "Pwede ko po bang makita ang mga SPECIAL ngayon?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-29T11:40:57.407630"
+    },
+    {
+      "english": "Do you offer utensils with takeout?",
+      "filipino": "Kasama po ba sa to-go ang mga utensils?",
+      "transliteration": "Kasama po ba sa TO-go ang mga UTENSIL?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-29T11:40:57.407630"
     }
   ],
-  "last_updated": "2026-12-28T12:28:05.444010"
+  "last_updated": "2026-12-29T11:40:57.407630"
 }
