@@ -1603,7 +1603,39 @@
     {
       "category": "Meeting People & Greetings",
       "date": "2026-12-30"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Motivation",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Perseverance",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-31"
     }
   ],
-  "last_updated": "2026-12-30T11:17:41.992853"
+  "last_updated": "2026-12-31T11:36:48.938944"
 }
